@@ -1,1 +1,5 @@
-Welcome to the 4-bull4zo-fe wiki!
+## MOA FE 문서
+
+### 1. 트러블 슈팅
+
+- [Release v1.0.1](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-v1.0.0%EC%97%90%EC%84%9C-%ED%88%AC%ED%91%9C-%EB%93%B1%EB%A1%9D-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0-%EC%8B%9C%EA%B0%84-%ED%91%9C%EA%B8%B0-%EC%98%A4%EB%A5%98)
