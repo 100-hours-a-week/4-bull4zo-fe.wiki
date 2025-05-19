@@ -2,8 +2,10 @@
 
 ### 1. 트러블 슈팅
 
-- [트러블 슈팅: 투표등록 미리보기 시간 표기 오류](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-v1.0.0%EC%97%90%EC%84%9C-%ED%88%AC%ED%91%9C-%EB%93%B1%EB%A1%9D-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0-%EC%8B%9C%EA%B0%84-%ED%91%9C%EA%B8%B0-%EC%98%A4%EB%A5%98)
+- [트러블 슈팅: 투표 등록 미리보기 시간 표기 오류](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-v1.0.0%EC%97%90%EC%84%9C-%ED%88%AC%ED%91%9C-%EB%93%B1%EB%A1%9D-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0-%EC%8B%9C%EA%B0%84-%ED%91%9C%EA%B8%B0-%EC%98%A4%EB%A5%98)
 
 - [트러블 슈팅: 튜토리얼 표기 오류](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC-%ED%8E%98%EC%9D%B4%EC%A7%80%EA%B0%80-%EB%8B%A4%EC%8B%9C-%EB%82%98%ED%83%80%EB%82%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%98%A4%EB%A5%98)
 
-- [트러블 슈팅: 투표등록 시 종료 시간 제한 누락](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-%ED%88%AC%ED%91%9C-%EB%93%B1%EB%A1%9D-%EC%8B%9C-%EC%A0%9C%ED%95%9C-%EC%8B%9C%EA%B0%84-%EB%88%84%EB%9D%BD)
+- [트러블 슈팅: 투표 등록 시 종료 시간 제한 누락](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-%ED%88%AC%ED%91%9C-%EB%93%B1%EB%A1%9D-%EC%8B%9C-%EC%A0%9C%ED%95%9C-%EC%8B%9C%EA%B0%84-%EB%88%84%EB%9D%BD)
+
+- [트러블 슈팅: 투표 카드 긴 내용 시 y축 미세 잘림 문제](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-%EC%A7%84%ED%96%89%EC%A4%91%EC%9D%B8-%ED%88%AC%ED%91%9C%EC%B9%B4%EB%93%9C%EC%9D%98-%EB%82%B4%EC%9A%A9-y%EC%B6%95-%EC%9E%98%EB%A6%BC)
