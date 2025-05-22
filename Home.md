@@ -9,3 +9,5 @@
 - [트러블 슈팅: 투표 등록 시 종료 시간 제한 누락](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-%ED%88%AC%ED%91%9C-%EB%93%B1%EB%A1%9D-%EC%8B%9C-%EC%A0%9C%ED%95%9C-%EC%8B%9C%EA%B0%84-%EB%88%84%EB%9D%BD)
 
 - [트러블 슈팅: 투표 카드 긴 내용 시 y축 미세 잘림 문제](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-%EC%A7%84%ED%96%89%EC%A4%91%EC%9D%B8-%ED%88%AC%ED%91%9C%EC%B9%B4%EB%93%9C%EC%9D%98-%EB%82%B4%EC%9A%A9-y%EC%B6%95-%EC%9E%98%EB%A6%BC)
+
+- [트러블 슈팅: 모바일 투표 스와이프 개선](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-%EC%A7%84%ED%96%89%EC%A4%91%EC%9D%B8-%ED%88%AC%ED%91%9C%EC%B9%B4%EB%93%9C%EC%9D%98-%EB%82%B4%EC%9A%A9-y%EC%B6%95-%EC%9E%98%EB%A6%BC)
