@@ -13,3 +13,5 @@
 - [트러블 슈팅: 모바일 투표 스와이프 개선](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-%EC%A7%84%ED%96%89%EC%A4%91%EC%9D%B8-%ED%88%AC%ED%91%9C%EC%B9%B4%EB%93%9C%EC%9D%98-%EB%82%B4%EC%9A%A9-y%EC%B6%95-%EC%9E%98%EB%A6%BC)
 
 - [트러블 슈팅: 모바일 SVG파일 깨짐](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%EB%AA%A8%EB%B0%94%EC%9D%BC-SVG%ED%8C%8C%EC%9D%BC-%EA%B9%A8%EC%A7%90)
+
+- [트러블 슈팅: vitest+storybook+msw 환경 설정 오류](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-vitest---storybook---msw-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-%EC%98%A4%EB%A5%98)
