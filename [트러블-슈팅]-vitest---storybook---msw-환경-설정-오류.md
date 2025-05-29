@@ -1,4 +1,4 @@
-## 테스트 환경 설정 에러
+## 테스트 환경 설정 에러(5/28)
 ### 🐞 에러 내용
 - 단위 테스트를 vitest, 통합 테스트를 storybook의 play와 msw로 진행하려는 과정에서 `pnpm test` 시 storybook에서 msw실행이 되지 않는 오류 발생
 
