@@ -20,4 +20,4 @@
 
 - [트러블 슈팅: 카드 추가 및 필터링 로직 개선 (5/30)](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%EC%B9%B4%EB%93%9C-%EC%B6%94%EA%B0%80-%EB%B0%8F-%ED%95%84%ED%84%B0%EB%A7%81-%EB%A1%9C%EC%A7%81-%EA%B0%9C%EC%84%A0/_edit)
 
-- [트러블 슈팅: 404정적 페이지 개발 오류 (6/2)(https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-404%EC%A0%95%EC%A0%81-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B0%9C%EB%B0%9C)
+- [트러블 슈팅: 404정적 페이지 개발 오류 (6/2)](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-404%EC%A0%95%EC%A0%81-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B0%9C%EB%B0%9C)
