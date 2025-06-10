@@ -22,4 +22,6 @@
 
 - [트러블 슈팅: 404정적 페이지 개발 오류 (6/2)](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-404%EC%A0%95%EC%A0%81-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B0%9C%EB%B0%9C)
 
-- [트럽르 슈팅: presigned 이미지 업로드 오류 (6/5)](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D--presigned-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%93%B1%EB%A1%9D)
+- [트러블 슈팅: presigned 이미지 업로드 오류 (6/5)](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D--presigned-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%93%B1%EB%A1%9D)
+
+- [트러블 슈팅: 댓글 등록 시 중복 생성 오류 (6/6)](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D--%EB%8C%93%EA%B8%80-%EB%93%B1%EB%A1%9D-%EC%8B%9C-%EC%A4%91%EB%B3%B5-%EC%83%9D%EC%84%B1/_edit)
