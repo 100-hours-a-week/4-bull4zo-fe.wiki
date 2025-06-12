@@ -27,3 +27,5 @@
 - [트러블 슈팅: 댓글 등록 시 중복 생성 오류 (6/10)](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D--%EB%8C%93%EA%B8%80-%EB%93%B1%EB%A1%9D-%EC%8B%9C-%EC%A4%91%EB%B3%B5-%EC%83%9D%EC%84%B1/_edit)
 
 - [트러블 슈팅: 이미지 등록 시 폴더 형식 .jpeg 업로드 요청 발생 버그(6/11)](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D--%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%93%B1%EB%A1%9D-%EC%8B%9C-%ED%8F%B4%EB%8D%94-%ED%98%95%EC%8B%9D-.jpeg-%EC%97%85%EB%A1%9C%EB%93%9C-%EC%9A%94%EC%B2%AD-%EB%B0%9C%EC%83%9D-%EB%B2%84%EA%B7%B8)
+
+- [트러블 슈팅: 롱 폴링 방식 과정에서 메모리 누수(6/12)](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%EB%A1%B1-%ED%8F%B4%EB%A7%81-%EB%B0%A9%EC%8B%9D-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%88%84%EC%88%98-%EB%B0%9C%EC%83%9D)
