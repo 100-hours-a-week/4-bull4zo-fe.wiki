@@ -39,3 +39,5 @@
 - [트러블 슈팅: react-query 낙관적 업데이트 버그 픽스(7/9)](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-react%E2%80%90query%EC%9D%98-%ED%99%95%EC%9E%A5%EC%84%B1-%EC%A0%9C%ED%95%9C%EC%9C%BC%EB%A1%9C-%EC%9D%B8%ED%95%9C-%EB%82%99%EA%B4%80%EC%A0%81-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EA%B0%9C%ED%8E%B8-%EB%AC%B8%EC%A0%9C/_edit)
 
 - [트러블 슈팅: drop‐down이 suspense fallbackrender 시 사라지지 않는 문제](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-drop%E2%80%90down%EC%9D%B4-suspense-fallbackrender-%EC%8B%9C-%EC%82%AC%EB%9D%BC%EC%A7%80%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+
+- [트러블 슈팅: 일부 api 호출 시 동기식으로 호출되는 문제](https://github.com/100-hours-a-week/4-bull4zo-fe/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%EC%9D%BC%EB%B6%80-api-%ED%98%B8%EC%B6%9C-%EC%8B%9C-%EB%8F%99%EA%B8%B0%EC%8B%9D%EC%9C%BC%EB%A1%9C-%ED%98%B8%EC%B6%9C%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
